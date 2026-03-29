@@ -33,3 +33,12 @@ def view_leaderboard(golferID, golferName, scorePar, roundNum, cutStatus):
         emoji = "\U0001F601" if cutStatus[i] == 1 else "\U00002639\U0000FE0F"
 
         print(f"{golferID[i]:<6} {golferName[i]:<20} {par_str:<6} {roundNum[i]:<4} {emoji}")
+
+# OPTION 2
+
+def delete_record(golferID, golferName, scorePar, roundNum, cutStatus):
+    try:
+        target = int(input("\nEnter Golfer ID to delete: "))
+    except ValueError:
+        print("Invalid input. Please enter a number.")
+        return
