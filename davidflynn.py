@@ -135,3 +135,20 @@ def main():
         print("3. Add Record")
         print("4. Update Cut Status")
         print("8. Save & Quit")
+
+        choice = input("Enter choice: ")
+
+        if choice == "1":
+            view_leaderboard(golferID, golferName, scorePar, roundNum, cutStatus)
+        elif choice == "2":
+            delete_record(golferID, golferName, scorePar, roundNum, cutStatus)
+        elif choice == "3":
+            add_record(golferID, golferName, scorePar, roundNum, cutStatus)
+        elif choice == "4":
+            update_cut_status(golferID, golferName, cutStatus)
+
+        elif choice == "8":
+            save_to_file(filename, golferID, golferName, scorePar, roundNum, cutStatus)
+            print("Goodbye!")
+        else:
+            print("Invalid choice, please try again.")
