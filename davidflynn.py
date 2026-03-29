@@ -26,3 +26,10 @@ def view_leaderboard(golferID, golferName, scorePar, roundNum, cutStatus):
 
     print(f"\n{'ID':<6} {'Player':<20} {'Par':<6} {'Rd':<4} {'Status'}")
     print("-" * 45)
+    for i in range(len(golferID)):
+        par_val = scorePar[i]
+
+        par_str = f"+{par_val}" if par_val > 0 else str(par_val)
+        emoji = "\U0001F601" if cutStatus[i] == 1 else "\U00002639\U0000FE0F"
+
+        print(f"{golferID[i]:<6} {golferName[i]:<20} {par_str:<6} {roundNum[i]:<4} {emoji}")
