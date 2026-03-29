@@ -20,3 +20,4 @@ def read_file(filename):
         f.close()
     except FileNotFoundError:
         print(f"Error: {filename} not found. Starting with empty lists.")
+    return gID, gName, gPar, gRound, Status
