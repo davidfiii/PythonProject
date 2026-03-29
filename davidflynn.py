@@ -100,3 +100,12 @@ def update_cut_status(golferID, golferName, cutStatus):
         print(golferName[idx], "has missed the cut.")
 
     choice = input("Change status? (y/n): ")
+
+    if choice.lower() == "y":
+        if cutStatus[idx] == 1:
+            cutStatus[idx] = 0
+        else:
+            cutStatus[idx] = 1
+        print("Cut status updated.")
+    else:
+        print("No change made.")
