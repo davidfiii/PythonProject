@@ -53,3 +53,23 @@ def delete_record(golferID, golferName, scorePar, roundNum, cutStatus):
         print("Record deleted.")
     else:
         print("Golfer ID not found.")
+
+#OPTION 3
+def add_record(golferID, golferName, scorePar, roundNum, cutStatus):
+    try:
+        new_id = int(input("\nEnter new Golfer ID: "))
+    except ValueError:
+        print("Invalid ID.")
+        return
+
+    if new_id in golferID:
+        print("Error: Golfer ID already exists.")
+        return
+
+    new_name = input("Enter Golfer Name: ")
+
+    try:
+        new_par = int(input("Enter Score Relative To Par: "))
+    except ValueError:
+        print("Invalid score.")
+        return
