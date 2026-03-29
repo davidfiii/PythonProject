@@ -45,7 +45,7 @@ def delete_record(golferID, golferName, scorePar, roundNum, cutStatus):
     if target in golferID:
         idx = golferID.index(target)
         print("Deleting:", golferName[idx])
-    golferID.pop(idx)
+        golferID.pop(idx)
         golferName.pop(idx)
         scorePar.pop(idx)
         roundNum.pop(idx)
