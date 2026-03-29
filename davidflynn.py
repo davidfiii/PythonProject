@@ -125,3 +125,13 @@ def main():
    filename = "masters_data.csv"
 
    golferID, golferName, scorePar, roundNum, cutStatus = read_file(filename)
+
+
+   choice = ""
+   while choice != "8":
+        print("\n--- US MASTERS MENU ---")
+        print("1. View Leaderboard")
+        print("2. Delete Record")
+        print("3. Add Record")
+        print("4. Update Cut Status")
+        print("8. Save & Quit")
