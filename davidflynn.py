@@ -119,3 +119,9 @@ def save_to_file(filename, golferID, golferName, scorePar, roundNum, cutStatus):
             f.write(line)
         f.close()
         print("Data saved successfully.")
+#MAIN
+def main():
+
+   filename = "masters_data.csv"
+
+   golferID, golferName, scorePar, roundNum, cutStatus = read_file(filename)
