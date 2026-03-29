@@ -42,3 +42,6 @@ def delete_record(golferID, golferName, scorePar, roundNum, cutStatus):
     except ValueError:
         print("Invalid input. Please enter a number.")
         return
+    if target in golferID:
+        idx = golferID.index(target)
+        print("Deleting:", golferName[idx])
