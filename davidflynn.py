@@ -21,3 +21,8 @@ def read_file(filename):
     except FileNotFoundError:
         print(f"Error: {filename} not found. Starting with empty lists.")
     return gID, gName, gPar, gRound, Status
+
+def view_leaderboard(golferID, golferName, scorePar, roundNum, cutStatus):
+
+    print(f"\n{'ID':<6} {'Player':<20} {'Par':<6} {'Rd':<4} {'Status'}")
+    print("-" * 45)
