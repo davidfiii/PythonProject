@@ -109,3 +109,13 @@ def update_cut_status(golferID, golferName, cutStatus):
         print("Cut status updated.")
     else:
         print("No change made.")
+
+#  OPTION 8:
+def save_to_file(filename, golferID, golferName, scorePar, roundNum, cutStatus):
+
+        f = open(filename, "w")
+        for i in range(len(golferID)):
+            line = f"{golferID[i]},{golferName[i]},{scorePar[i]},{roundNum[i]},{cutStatus[i]}\n"
+            f.write(line)
+        f.close()
+        print("Data saved successfully.")
