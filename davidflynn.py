@@ -73,3 +73,9 @@ def add_record(golferID, golferName, scorePar, roundNum, cutStatus):
     except ValueError:
         print("Invalid score.")
         return
+    golferID.append(new_id)
+    golferName.append(new_name)
+    scorePar.append(new_par)
+    roundNum.append(2)
+    cutStatus.append(1)
+    print(f"Golfer '{new_name}' added successfully.")
