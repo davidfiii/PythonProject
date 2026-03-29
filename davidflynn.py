@@ -79,3 +79,17 @@ def add_record(golferID, golferName, scorePar, roundNum, cutStatus):
     roundNum.append(2)
     cutStatus.append(1)
     print(f"Golfer '{new_name}' added successfully.")
+
+#OPTION 4:
+def update_cut_status(golferID, golferName, cutStatus):
+    try:
+        target = int(input("Enter Golfer ID: "))
+    except:
+        print("Invalid input.")
+        return
+
+    if target not in golferID:
+        print("Golfer ID not found.")
+        return
+
+    idx = golferID.index(target)
